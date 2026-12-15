@@ -4,17 +4,17 @@
 
 [![Demo da loja Bloome: catálogo, página do produto e três decisões registradas em ADRs](assets/bloome-demo.gif)](https://bloome-ztzp.onrender.com/)
 
-Loja no ar: [bloome-ztzp.onrender.com](https://bloome-ztzp.onrender.com/) · Código: [bloome-catalogo](https://github.com/martin-alexandre-707/bloome-catalogo)
+Loja no ar: [bloome-ztzp.onrender.com](https://bloome-ztzp.onrender.com/) · Código: [bloome-catalogo](https://github.com/martin-alexandre-707/bloome-catalogo) · [Decisões de arquitetura](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
 
 Sistemas de Informação no CESMAC · atualmente no departamento de TI da SEMGE, em Maceió.
 
-## Três decisões do Bloome
+## O que eu faço
 
-- **O carrinho guarda só o id da variação e a quantidade.** Nome, cor e preço são relidos do banco a cada tela — cookie do visitante não é fonte de verdade. [ADR-027](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md#adr-027--carrinho-na-sessão-referência-à-variação-não-cópia-do-produto)
-- **O pedido nasce numa transação única.** Pedido, itens e verificação de estoque vão juntos; se qualquer passo falha, rollback e o carrinho continua intacto. [ADR-028](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md#adr-028--checkout-do-mvp-login-no-clique-correios-em-breve-pedido-em-transação)
-- **Slug do nome na URL no lugar do ID numérico.** `/produtos/cordao-coracao` em vez de `/produtos/42`. [ADR-030](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md#adr-030--url-do-produto-slug-do-nome-no-lugar-do-id-numérico)
-
-O registro completo, com contexto e alternativas descartadas, está em [docs/DECISOES.md](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md).
+- **Back-end:** rotas e regras de negócio em Python/Flask, com PostgreSQL
+- **Banco de dados:** modelagem, SQL puro e transações
+- **Front-end:** HTML e CSS
+- **Automação:** scripts em Python e PowerShell para tarefas do dia a dia
+- **Estudos:** arquitetura de software em geral, design patterns e system design
 
 ## Stack
 
