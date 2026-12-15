@@ -20,25 +20,25 @@
 
 ---
 
-Construo aplicações web **de ponta a ponta**, da modelagem do banco à interface, e estudo arquitetura, *design patterns* e *system design* para escrever código que envelhece bem.
+Construo aplicações web **de ponta a ponta**, da modelagem do banco à interface, e estudo arquitetura, *design patterns* e *system design* para entender o porquê de cada decisão.
 
-> I build web applications **end to end**, from data modeling to the interface, and study architecture, design patterns and system design to write code that ages well.
+> I build web applications **end to end**, from data modeling to the interface, and study architecture, design patterns and system design to understand the why behind each decision.
 
 ## Sobre mim
 
-- **Full stack na prática:** backend em Python/Flask, banco em PostgreSQL e frontend em HTML, CSS e JavaScript
+- **Do banco à interface:** backend em Python/Flask, banco em PostgreSQL e frontend em HTML, CSS e JavaScript
 - **Foco de estudo:** design de software, com design patterns, arquitetura em camadas, separação de responsabilidades e system design
-- **Qualidade como requisito:** acessibilidade (WCAG 2.1 AA), semântica e experiência de uso desde o primeiro commit
+- **Acessibilidade como requisito:** WCAG 2.1 AA e HTML semântico no projeto que está no ar
 - **Automação no dia a dia:** scripts em Python e PowerShell para resolver problemas reais
-- **Aprendendo agora:** testes automatizados, observabilidade e boas práticas de engenharia de software
+- **Estudando agora:** POO em Python e estruturas de dados
 
 ## About me
 
-- **Full stack in practice:** Python/Flask backends, PostgreSQL databases and HTML, CSS & JavaScript frontends
+- **From database to interface:** Python/Flask backends, PostgreSQL databases and HTML, CSS & JavaScript frontends
 - **Study focus:** software design, including design patterns, layered architecture, separation of concerns and system design
-- **Quality as a requirement:** accessibility (WCAG 2.1 AA), semantics and user experience from the first commit
+- **Accessibility as a requirement:** WCAG 2.1 AA and semantic HTML in a project that is live
 - **Everyday automation:** Python and PowerShell tooling to solve real problems
-- **Currently learning:** automated testing, observability and software engineering best practices
+- **Currently studying:** Python OOP and data structures
 
 ---
 
