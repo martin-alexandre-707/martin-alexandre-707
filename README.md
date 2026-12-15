@@ -2,7 +2,7 @@
 
 **Engenheiro de Software Júnior** · arquitetura e back-end · Python, Flask e PostgreSQL
 
-[![Catálogo da loja Bloome, com produtos, preços e carrinho](https://raw.githubusercontent.com/martin-alexandre-707/bloome-catalogo/main/docs/capturas/catalogo.png)](https://bloome-ztzp.onrender.com/)
+[![Demo da loja Bloome: catálogo, página do produto e três decisões registradas em ADRs](assets/bloome-demo.gif)](https://bloome-ztzp.onrender.com/)
 
 Loja no ar: [bloome-ztzp.onrender.com](https://bloome-ztzp.onrender.com/) · Código: [bloome-catalogo](https://github.com/martin-alexandre-707/bloome-catalogo)
 
