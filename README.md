@@ -1,19 +1,22 @@
-# Olá, eu sou Martin Alexandre
+# Martin Alexandre
 
-**Engenheiro de Software Júnior** · arquitetura de software e back-end
+**Engenheiro de Software Júnior** · arquitetura e back-end · Python, Flask e PostgreSQL
 
-Cursando Sistemas de Informação no CESMAC. Atualmente no departamento de TI da SEMGE, em Maceió.
+[![Catálogo da loja Bloome, com produtos, preços e carrinho](https://raw.githubusercontent.com/martin-alexandre-707/bloome-catalogo/main/docs/capturas/catalogo.png)](https://bloome-ztzp.onrender.com/)
 
-Meu foco é arquitetura: entender como o sistema é dividido, onde a regra de negócio mora e por que cada decisão foi tomada antes de virar código. Estudo design patterns e system design, e uso Python/Flask com PostgreSQL para colocar isso em prática.
+Loja no ar: [bloome-ztzp.onrender.com](https://bloome-ztzp.onrender.com/) · Código: [bloome-catalogo](https://github.com/martin-alexandre-707/bloome-catalogo)
 
-## O que eu faço?
+Sistemas de Informação no CESMAC · atualmente no departamento de TI da SEMGE, em Maceió.
 
-- **Back-end:** rotas e regras de negócio em Python/Flask, com PostgreSQL
-- **Banco de dados:** modelagem, SQL puro e transações
-- **Front-end:** HTML e CSS
-- **Automação:** scripts em Python e PowerShell para tarefas do dia a dia
+## Três decisões do Bloome
 
-## Tech Stack
+- **O carrinho guarda só o id da variação e a quantidade.** Nome, cor e preço são relidos do banco a cada tela — cookie do visitante não é fonte de verdade. [ADR-027](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md#adr-027--carrinho-na-sessão-referência-à-variação-não-cópia-do-produto)
+- **O pedido nasce numa transação única.** Pedido, itens e verificação de estoque vão juntos; se qualquer passo falha, rollback e o carrinho continua intacto. [ADR-028](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md#adr-028--checkout-do-mvp-login-no-clique-correios-em-breve-pedido-em-transação)
+- **Slug do nome na URL no lugar do ID numérico.** `/produtos/cordao-coracao` em vez de `/produtos/42`. [ADR-030](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md#adr-030--url-do-produto-slug-do-nome-no-lugar-do-id-numérico)
+
+O registro completo, com contexto e alternativas descartadas, está em [docs/DECISOES.md](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md).
+
+## Stack
 
 **Back-end**
 
@@ -38,22 +41,9 @@ Meu foco é arquitetura: entender como o sistema é dividido, onde a regra de ne
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
-## Projeto em destaque
-
-<a href="https://github.com/martin-alexandre-707/bloome-catalogo">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=martin-alexandre-707&repo=bloome-catalogo&theme=tokyonight&hide_border=true" alt="bloome-catalogo" />
-</a>
-
-[![Ver site](https://img.shields.io/badge/Ver%20site-2E7D32?style=for-the-badge&logo=render&logoColor=white)](https://bloome-ztzp.onrender.com/)
-[![Decisões](https://img.shields.io/badge/Decis%C3%B5es-4B5563?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
-
 ## Outros projetos
 
-<a href="https://github.com/martin-alexandre-707/simulador-orcamento-federal">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=martin-alexandre-707&repo=simulador-orcamento-federal&theme=tokyonight&hide_border=true" alt="simulador-orcamento-federal" />
-</a>
-
-[![Ver site](https://img.shields.io/badge/Ver%20site-2E7D32?style=for-the-badge&logo=vercel&logoColor=white)](https://simulador-orcamento-federal.vercel.app/)
+**[simulador-orcamento-federal](https://github.com/martin-alexandre-707/simulador-orcamento-federal)** — simulador do orçamento federal com dados da LOA 2026: cenários de corte no gasto público, em React + Vite + Tailwind CSS · [site](https://simulador-orcamento-federal.vercel.app/)
 
 ## Contato
 
