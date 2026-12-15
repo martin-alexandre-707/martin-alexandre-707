@@ -28,9 +28,7 @@ Construo aplicações web **de ponta a ponta**, da modelagem do banco à interfa
 
 - **Do banco à interface:** backend em Python/Flask, banco em PostgreSQL e frontend em HTML, CSS e JavaScript
 - **Foco de estudo:** design de software, com design patterns, arquitetura em camadas, separação de responsabilidades e system design
-- **Acessibilidade como requisito:** WCAG 2.1 AA e HTML semântico no projeto que está no ar
 - **Automação no dia a dia:** scripts em Python e PowerShell para resolver problemas reais
-- **Estudando agora:** POO em Python e estruturas de dados
 
 ## About me
 
@@ -73,12 +71,3 @@ Catálogo, carrinho, favoritos, cadastro, pedidos e painel do cliente, feitos de
 
 ---
 
-<div align="center">
-
-### Vamos conversar
-
-Aberto a trocar ideia sobre arquitetura, Python, frontend e automação, e a colaborar em projetos onde eu possa aprender e entregar de verdade.
-
-<sub><i>"Primeiro faça funcionar, depois faça certo, depois faça rápido."</i></sub>
-
-</div>
