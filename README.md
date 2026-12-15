@@ -36,7 +36,6 @@ Construo aplicações web **de ponta a ponta**, da modelagem do banco à interfa
 - **Study focus:** software design, including design patterns, layered architecture, separation of concerns and system design
 - **Accessibility as a requirement:** WCAG 2.1 AA and semantic HTML in a project that is live
 - **Everyday automation:** Python and PowerShell tooling to solve real problems
-- **Currently studying:** Python OOP and data structures
 
 ---
 
@@ -44,7 +43,7 @@ Construo aplicações web **de ponta a ponta**, da modelagem do banco à interfa
 
 ### Bloome — loja de acessórios artesanais
 
-Catálogo, carrinho, favoritos, cadastro, pedidos e painel do cliente, feitos de ponta a ponta com foco em **acessibilidade** e **experiência de uso**.
+Loja de acessórios artesanais em Flask + PostgreSQL, no ar: catálogo, carrinho e pedidos, com acessibilidade WCAG 2.1 AA.
 
 <div align="center">
 
@@ -68,6 +67,4 @@ Catálogo, carrinho, favoritos, cadastro, pedidos e painel do cliente, feitos de
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martin-alexandre-707&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Linguagens mais usadas" />
 
 </div>
-
----
 
