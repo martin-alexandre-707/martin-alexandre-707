@@ -20,6 +20,7 @@ Cursando **Sistemas de Informação** no CESMAC. Construo aplicações web **de 
 - **Front-end:** HTML, CSS e JavaScript, sem framework
 - **Acessibilidade:** WCAG 2.1 AA e HTML semântico
 - **Automação:** scripts em Python e PowerShell para tarefas do dia a dia
+- **Versionamento:** Git e GitHub no fluxo de trabalho, com histórico de commits e deploy a partir do repositório
 
 ## About me
 
@@ -28,6 +29,7 @@ Cursando **Sistemas de Informação** no CESMAC. Construo aplicações web **de 
 - **Frontend:** HTML, CSS and JavaScript, no framework
 - **Accessibility:** WCAG 2.1 AA and semantic HTML
 - **Automation:** Python and PowerShell scripts for everyday tasks
+- **Versioning:** Git and GitHub in the workflow, with commit history and deploys from the repository
 
 ## Tech Stack
 
@@ -57,7 +59,7 @@ Cursando **Sistemas de Informação** no CESMAC. Construo aplicações web **de 
 
 ## Projetos
 
-- **[bloome-catalogo](https://github.com/martin-alexandre-707/bloome-catalogo)** — e-commerce em Flask + PostgreSQL, no ar, com acessibilidade WCAG 2.1 AA · [site](https://bloome-ztzp.onrender.com/) · [decisões](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
+- **[bloome-catalogo](https://github.com/martin-alexandre-707/bloome-catalogo)** — e-commerce em Flask + PostgreSQL, no ar: catálogo, carrinho e checkout, com área da vendedora para cadastro de produtos, API de pagamento e cálculo de frete; acessibilidade WCAG 2.1 AA · [site](https://bloome-ztzp.onrender.com/) · [decisões](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
 - **[Bloome](https://github.com/martin-alexandre-707/Bloome)** — sistema de vendas com arquitetura em camadas (services, repositories)
 - **[bloome-ux](https://github.com/martin-alexandre-707/bloome-ux)** — documentação de UX/UI: pesquisa, fluxos e protótipos
 - **[Rh-C](https://github.com/martin-alexandre-707/Rh-C)** — exercícios de lógica e estruturas de dados em C
