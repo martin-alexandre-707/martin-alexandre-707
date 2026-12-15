@@ -9,9 +9,9 @@
 
 ---
 
-Cursando **Sistemas de Informação** no CESMAC. Construo aplicações web **de ponta a ponta**, da modelagem do banco à interface, e estudo arquitetura, *design patterns* e *system design* para entender o porquê de cada decisão.
+Cursando **Sistemas de Informação** no CESMAC. Atualmente no departamento de TI da SEMGE, em Maceió. Construo aplicações web **de ponta a ponta**, da modelagem do banco à interface, e estudo arquitetura, *design patterns* e *system design* para entender o porquê de cada decisão.
 
-> Studying **Information Systems** at CESMAC. I build web applications **end to end**, from data modeling to the interface, and study architecture, design patterns and system design to understand the why behind each decision.
+> Studying **Information Systems** at CESMAC. Currently at the IT department of SEMGE, in Maceió. I build web applications **end to end**, from data modeling to the interface, and study architecture, design patterns and system design to understand the why behind each decision.
 
 ## O que eu faço?
 
