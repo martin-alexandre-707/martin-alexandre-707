@@ -2,8 +2,8 @@
 
 # Martin Alexandre
 
-**Engenheiro de Software Júnior · Arquitetura & Back-end · IA aplicada**
-<sub>Junior Software Engineer · Architecture & Backend · Applied AI</sub>
+**Desenvolvedor Full Stack · Engenheiro de Software Júnior**
+<sub>Full Stack Developer · Junior Software Engineer</sub>
 
 <br />
 
@@ -20,61 +20,47 @@
 
 ---
 
-Estou aprendendo a **decidir antes de codar**.
+Construo aplicações web **de ponta a ponta**, da modelagem do banco à interface, e estudo arquitetura, *design patterns* e *system design* para escrever código que envelhece bem.
 
-Arquitetura e back-end são o meu foco: onde a regra de negócio mora, como as responsabilidades se dividem, o que vira padrão e o que vira documentação. Código é a parte que a IA já resolve bem; a decisão de como ele se organiza continua sendo minha.
+> I build web applications **end to end**, from data modeling to the interface, and study architecture, design patterns and system design to write code that ages well.
 
-> I'm learning to **decide before I code**. Architecture and backend are my focus: where business rules live, how responsibilities are split, what becomes a pattern and what becomes documentation. Writing code is what AI already does well; the decision of how it is organized is still mine.
+## Sobre mim
 
-## Como eu trabalho
+- **Full stack na prática:** backend em Python/Flask, banco em PostgreSQL e frontend em HTML, CSS e JavaScript
+- **Foco de estudo:** design de software, com design patterns, arquitetura em camadas, separação de responsabilidades e system design
+- **Qualidade como requisito:** acessibilidade (WCAG 2.1 AA), semântica e experiência de uso desde o primeiro commit
+- **Automação no dia a dia:** scripts em Python e PowerShell para resolver problemas reais
+- **Aprendendo agora:** testes automatizados, observabilidade e boas práticas de engenharia de software
 
-- **Decisão registrada:** contexto, alternativa considerada e consequência, não só a escolha final
-- **Separação de responsabilidades antes de padrão:** o padrão vem quando o problema aparece, não antes
-- **Teste que prova a regra,** e não o clique no navegador
-- **Acessibilidade como requisito,** não como acabamento
-- **IA como crítica:** eu escrevo o raciocínio primeiro, ela aponta o que ficou de fora
+## About me
 
-## Projeto em destaque: Bloome
+- **Full stack in practice:** Python/Flask backends, PostgreSQL databases and HTML, CSS & JavaScript frontends
+- **Study focus:** software design, including design patterns, layered architecture, separation of concerns and system design
+- **Quality as a requirement:** accessibility (WCAG 2.1 AA), semantics and user experience from the first commit
+- **Everyday automation:** Python and PowerShell tooling to solve real problems
+- **Currently learning:** automated testing, observability and software engineering best practices
 
-Loja de acessórios artesanais no ar, feita em **Flask + PostgreSQL** com frontend em HTML, CSS e JavaScript. É onde pratiquei boa parte do que sei hoje.
+---
 
-- **SQL puro com `psycopg`, sem ORM**, para enxergar o custo de cada consulta
-- **Carrinho sem o preço na sessão**, com o total vindo do banco
-- **Pedido criado em transação**, com baixa de estoque no banco
-- **Acessibilidade WCAG 2.1 AA** tratada como requisito
-- **Decisões registradas** em `docs/DECISOES.md`, no formato de ADR
+## Projeto em destaque · Featured project
+
+### Bloome — loja de acessórios artesanais
+
+Catálogo, carrinho, favoritos, cadastro, pedidos e painel do cliente, feitos de ponta a ponta com foco em **acessibilidade** e **experiência de uso**.
 
 <div align="center">
 
+[![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white)](https://jinja.palletsprojects.com/)
+[![WCAG 2.1 AA](https://img.shields.io/badge/WCAG-2.1%20AA-2E7D32?style=flat-square)](https://www.w3.org/WAI/WCAG21/quickref/)
+
 [![Ver site](https://img.shields.io/badge/Ver%20site-2E7D32?style=for-the-badge&logo=render&logoColor=white)](https://bloome-ztzp.onrender.com/)
-[![Código](https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo/)
-[![Decisões](https://img.shields.io/badge/Decis%C3%B5es-ADRs-4B5563?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
+[![Código](https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo)
 
 </div>
 
-## O que estou estudando
-
-Um tema por vez, na ordem de um plano, terminando em uma entrega pequena:
-
-| Tema | Por que estou estudando |
-| --- | --- |
-| Estruturas de dados e POO | Para modelar regra de negócio como objeto, e não como dicionário solto |
-| HTTP, SQL e transações | Para explicar o caminho de uma requisição e o que quebra sem transação |
-| Design patterns e arquitetura em camadas | Para aplicar padrão onde ele resolve algo, sem forçar |
-| Documentação e ADRs | Para registrar o contexto de cada decisão e conseguir defendê-la depois |
-| System design e C4 | Para desenhar o sistema em níveis antes de sair implementando |
-| IA aplicada: RAG, agentes e avaliação | Para saber quando um fluxo fixo resolve melhor que um agente |
-| Métodos com agentes (BMAD) | Para usar IA no processo com planejamento explícito, em vez de só gerar código |
-
-<sub>Ainda não domino tudo isso. Prefiro dizer onde estou a inflar o currículo.</sub>
-
-## In English
-
-Junior software engineer, studying Information Systems. I focus on **architecture and backend**: where business rules live, how responsibilities are split and what deserves documentation. I write the reasoning first and use AI to critique it, not to replace it.
-
-My main project is **Bloome**, a live Flask + PostgreSQL store where most of my practical decisions came from: plain SQL instead of an ORM, a cart that never trusts the client for prices, orders created inside a transaction, and accessibility as a requirement.
-
-Currently studying: data structures and OOP, HTTP/SQL/transactions, design patterns and layered architecture, documentation and ADRs, C4 system design, applied AI (RAG, agents, evaluation) and agent-based workflows such as BMAD.
+---
 
 ## GitHub
 
@@ -91,7 +77,7 @@ Currently studying: data structures and OOP, HTTP/SQL/transactions, design patte
 
 ### Vamos conversar
 
-Aberto a trocar ideia sobre arquitetura, back-end e IA aplicada, e a colaborar em projetos onde eu possa aprender com decisão de verdade.
+Aberto a trocar ideia sobre arquitetura, Python, frontend e automação, e a colaborar em projetos onde eu possa aprender e entregar de verdade.
 
 <sub><i>"Primeiro faça funcionar, depois faça certo, depois faça rápido."</i></sub>
 
