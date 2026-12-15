@@ -20,65 +20,41 @@
 
 ---
 
-Meu interesse não é só fazer o código funcionar: é entender **por que** cada decisão foi tomada, registrá-la e conseguir defendê-la depois. Estudo arquitetura, back-end e IA aplicada, e uso o **Bloome** como laboratório para transformar teoria em escolha concreta.
+Estou aprendendo a **decidir antes de codar**.
 
-> I care less about making code work and more about **why** each decision was made, writing it down and being able to defend it later. I study architecture, backend and applied AI, using **Bloome** as the lab where theory becomes a concrete decision.
+Arquitetura e back-end são o meu foco: onde a regra de negócio mora, como as responsabilidades se dividem, o que vira padrão e o que vira documentação. Código é a parte que a IA já resolve bem; a decisão de como ele se organiza continua sendo minha.
 
-## Sobre mim
+> I'm learning to **decide before I code**. Architecture and backend are my focus: where business rules live, how responsibilities are split, what becomes a pattern and what becomes documentation. Writing code is what AI already does well; the decision of how it is organized is still mine.
 
-- Engenheiro de software júnior em formação, cursando Sistemas de Informação
-- Foco em **arquitetura e back-end**: como dividir responsabilidades, onde colocar a regra de negócio e o que documentar
-- Interesse crescente em **IA aplicada**: RAG, agentes e como avaliar se o sistema está acertando
-- Gosto de **explicar o porquê**: cada decisão relevante vira registro, e a IA só critica depois que eu escrevo
-- Ainda estou no começo e prefiro dizer isso a inflar currículo
+## Como eu trabalho
 
-## Estudo de caso: Bloome
-
-Loja de acessórios artesanais no ar, feita em **Flask + PostgreSQL**, com frontend em HTML, CSS e JavaScript. É onde testo arquitetura de verdade, com usuário real do outro lado.
-
-O que existe hoje e eu consigo explicar:
-
-- **SQL puro com `psycopg`, sem ORM**, para controlar a consulta e enxergar o custo de cada uma
-- **Carrinho na sessão sem o preço**, para o total nunca vir do cliente
-- **Pedido criado em transação**, com baixa de estoque no banco e `DELETE` bloqueado
-- **Login com bcrypt e sessão**, em vez de guardar credencial no frontend
-- **Acessibilidade WCAG 2.1 AA** tratada como requisito, não como acabamento
-- **Decisões registradas** em `docs/DECISOES.md`, no formato de ADR
-
-<div align="center">
-
-[![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white)](https://jinja.palletsprojects.com/)
-[![WCAG 2.1 AA](https://img.shields.io/badge/WCAG-2.1%20AA-2E7D32?style=flat-square)](https://www.w3.org/WAI/WCAG21/quickref/)
-
-[![Ver site](https://img.shields.io/badge/Ver%20site-2E7D32?style=for-the-badge&logo=render&logoColor=white)](https://bloome-ztzp.onrender.com/)
-[![Código](https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo)
-[![Decisões](https://img.shields.io/badge/Decis%C3%B5es-ADRs-4B5563?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
-
-</div>
+- **Decisão registrada:** contexto, alternativa considerada e consequência, não só a escolha final
+- **Separação de responsabilidades antes de padrão:** o padrão vem quando o problema aparece, não antes
+- **Teste que prova a regra,** e não o clique no navegador
+- **Acessibilidade como requisito,** não como acabamento
+- **IA como crítica:** eu escrevo o raciocínio primeiro, ela aponta o que ficou de fora
 
 ## O que estou estudando
 
-Na ordem do meu plano de estudos, um tema por vez e uma entrega pequena no Bloome a cada tema:
+Um tema por vez, na ordem de um plano, terminando em uma entrega pequena:
 
 | Tema | Por que estou estudando |
 | --- | --- |
-| Estruturas de dados e POO | Para modelar o carrinho como objeto com regras, e não como dicionário solto na sessão |
-| HTTP, SQL e transações | Para explicar o caminho do clique até o banco e o que quebra sem transação |
+| Estruturas de dados e POO | Para modelar regra de negócio como objeto, e não como dicionário solto |
+| HTTP, SQL e transações | Para explicar o caminho de uma requisição e o que quebra sem transação |
 | Design patterns e arquitetura em camadas | Para aplicar padrão onde ele resolve algo, sem forçar |
-| Documentação e ADRs | Para registrar contexto e consequência, e não só a escolha final |
+| Documentação e ADRs | Para registrar o contexto de cada decisão e conseguir defendê-la depois |
 | System design e C4 | Para desenhar o sistema em níveis antes de sair implementando |
-| IA aplicada: RAG, agentes e avaliação | Para entender quando um fluxo fixo resolve melhor que um agente |
+| IA aplicada: RAG, agentes e avaliação | Para saber quando um fluxo fixo resolve melhor que um agente |
 | Métodos com agentes (BMAD) | Para usar IA no processo com planejamento explícito, em vez de só gerar código |
 
-<sub>Ainda não domino tudo isso. Domino o que está no Bloome, e o resto está no caminho.</sub>
+<sub>Ainda não domino tudo isso. Prefiro dizer onde estou a inflar o currículo.</sub>
 
 ## In English
 
-Junior software engineer, currently studying Information Systems. I focus on **architecture and backend**: where business rules live, how responsibilities are split and what deserves documentation. I learn in public through **Bloome**, a live Flask + PostgreSQL store where each relevant decision is recorded as an ADR before AI gets to criticize it.
+Junior software engineer, studying Information Systems. I focus on **architecture and backend**: where business rules live, how responsibilities are split and what deserves documentation. I write the reasoning first and use AI to critique it, not to replace it.
 
-Currently studying: data structures and OOP, HTTP/SQL/transactions, design patterns and layered architecture, C4 system design, applied AI (RAG, agents, evaluation) and agent-based workflows such as BMAD.
+Currently studying: data structures and OOP, HTTP/SQL/transactions, design patterns and layered architecture, documentation and ADRs, C4 system design, applied AI (RAG, agents, evaluation) and agent-based workflows such as BMAD.
 
 ## GitHub
 
