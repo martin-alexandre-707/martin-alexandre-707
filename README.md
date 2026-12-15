@@ -2,8 +2,8 @@
 
 # Martin Alexandre
 
-**Desenvolvedor Full Stack · Engenheiro de Software Júnior**
-<sub>Full Stack Developer · Junior Software Engineer</sub>
+**Engenheiro de Software Júnior · Arquitetura & Back-end · IA aplicada**
+<sub>Junior Software Engineer · Architecture & Backend · Applied AI</sub>
 
 <br />
 
@@ -20,33 +20,30 @@
 
 ---
 
-Construo aplicações web **de ponta a ponta**, da modelagem do banco à interface, e estudo arquitetura, *design patterns* e *system design* para escrever código que envelhece bem.
+Meu interesse não é só fazer o código funcionar: é entender **por que** cada decisão foi tomada, registrá-la e conseguir defendê-la depois. Estudo arquitetura, back-end e IA aplicada, e uso o **Bloome** como laboratório para transformar teoria em escolha concreta.
 
-> I build web applications **end to end**, from data modeling to the interface, and study architecture, design patterns and system design to write code that ages well.
+> I care less about making code work and more about **why** each decision was made, writing it down and being able to defend it later. I study architecture, backend and applied AI, using **Bloome** as the lab where theory becomes a concrete decision.
 
 ## Sobre mim
 
-- **Full stack na prática:** backend em Python/Flask, banco em PostgreSQL e frontend em HTML, CSS e JavaScript
-- **Foco de estudo:** design de software, com design patterns, arquitetura em camadas, separação de responsabilidades e system design
-- **Qualidade como requisito:** acessibilidade (WCAG 2.1 AA), semântica e experiência de uso desde o primeiro commit
-- **Automação no dia a dia:** scripts em Python e PowerShell para resolver problemas reais
-- **Aprendendo agora:** testes automatizados, observabilidade e boas práticas de engenharia de software
+- Engenheiro de software júnior em formação, cursando Sistemas de Informação
+- Foco em **arquitetura e back-end**: como dividir responsabilidades, onde colocar a regra de negócio e o que documentar
+- Interesse crescente em **IA aplicada**: RAG, agentes e como avaliar se o sistema está acertando
+- Gosto de **explicar o porquê**: cada decisão relevante vira registro, e a IA só critica depois que eu escrevo
+- Ainda estou no começo e prefiro dizer isso a inflar currículo
 
-## About me
+## Estudo de caso: Bloome
 
-- **Full stack in practice:** Python/Flask backends, PostgreSQL databases and HTML, CSS & JavaScript frontends
-- **Study focus:** software design, including design patterns, layered architecture, separation of concerns and system design
-- **Quality as a requirement:** accessibility (WCAG 2.1 AA), semantics and user experience from the first commit
-- **Everyday automation:** Python and PowerShell tooling to solve real problems
-- **Currently learning:** automated testing, observability and software engineering best practices
+Loja de acessórios artesanais no ar, feita em **Flask + PostgreSQL**, com frontend em HTML, CSS e JavaScript. É onde testo arquitetura de verdade, com usuário real do outro lado.
 
----
+O que existe hoje e eu consigo explicar:
 
-## Projeto em destaque · Featured project
-
-### Bloome — loja de acessórios artesanais
-
-Catálogo, carrinho, favoritos, cadastro, pedidos e painel do cliente, feitos de ponta a ponta com foco em **acessibilidade** e **experiência de uso**.
+- **SQL puro com `psycopg`, sem ORM**, para controlar a consulta e enxergar o custo de cada uma
+- **Carrinho na sessão sem o preço**, para o total nunca vir do cliente
+- **Pedido criado em transação**, com baixa de estoque no banco e `DELETE` bloqueado
+- **Login com bcrypt e sessão**, em vez de guardar credencial no frontend
+- **Acessibilidade WCAG 2.1 AA** tratada como requisito, não como acabamento
+- **Decisões registradas** em `docs/DECISOES.md`, no formato de ADR
 
 <div align="center">
 
@@ -57,10 +54,31 @@ Catálogo, carrinho, favoritos, cadastro, pedidos e painel do cliente, feitos de
 
 [![Ver site](https://img.shields.io/badge/Ver%20site-2E7D32?style=for-the-badge&logo=render&logoColor=white)](https://bloome-ztzp.onrender.com/)
 [![Código](https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo)
+[![Decisões](https://img.shields.io/badge/Decis%C3%B5es-ADRs-4B5563?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
 
 </div>
 
----
+## O que estou estudando
+
+Na ordem do meu plano de estudos, um tema por vez e uma entrega pequena no Bloome a cada tema:
+
+| Tema | Por que estou estudando |
+| --- | --- |
+| Estruturas de dados e POO | Para modelar o carrinho como objeto com regras, e não como dicionário solto na sessão |
+| HTTP, SQL e transações | Para explicar o caminho do clique até o banco e o que quebra sem transação |
+| Design patterns e arquitetura em camadas | Para aplicar padrão onde ele resolve algo, sem forçar |
+| Documentação e ADRs | Para registrar contexto e consequência, e não só a escolha final |
+| System design e C4 | Para desenhar o sistema em níveis antes de sair implementando |
+| IA aplicada: RAG, agentes e avaliação | Para entender quando um fluxo fixo resolve melhor que um agente |
+| Métodos com agentes (BMAD) | Para usar IA no processo com planejamento explícito, em vez de só gerar código |
+
+<sub>Ainda não domino tudo isso. Domino o que está no Bloome, e o resto está no caminho.</sub>
+
+## In English
+
+Junior software engineer, currently studying Information Systems. I focus on **architecture and backend**: where business rules live, how responsibilities are split and what deserves documentation. I learn in public through **Bloome**, a live Flask + PostgreSQL store where each relevant decision is recorded as an ADR before AI gets to criticize it.
+
+Currently studying: data structures and OOP, HTTP/SQL/transactions, design patterns and layered architecture, C4 system design, applied AI (RAG, agents, evaluation) and agent-based workflows such as BMAD.
 
 ## GitHub
 
@@ -77,7 +95,7 @@ Catálogo, carrinho, favoritos, cadastro, pedidos e painel do cliente, feitos de
 
 ### Vamos conversar
 
-Aberto a trocar ideia sobre arquitetura, Python, frontend e automação, e a colaborar em projetos onde eu possa aprender e entregar de verdade.
+Aberto a trocar ideia sobre arquitetura, back-end e IA aplicada, e a colaborar em projetos onde eu possa aprender com decisão de verdade.
 
 <sub><i>"Primeiro faça funcionar, depois faça certo, depois faça rápido."</i></sub>
 
