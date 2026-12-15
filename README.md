@@ -5,59 +5,62 @@
 **Desenvolvedor Full Stack · Engenheiro de Software Júnior**
 <sub>Full Stack Developer · Junior Software Engineer</sub>
 
-<br />
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
-
 </div>
 
 ---
 
-Construo aplicações web **de ponta a ponta**, da modelagem do banco à interface, e estudo arquitetura, *design patterns* e *system design* para entender o porquê de cada decisão.
+Cursando **Sistemas de Informação** no CESMAC. Construo aplicações web **de ponta a ponta**, da modelagem do banco à interface, e estudo arquitetura, *design patterns* e *system design* para entender o porquê de cada decisão.
 
-> I build web applications **end to end**, from data modeling to the interface, and study architecture, design patterns and system design to understand the why behind each decision.
+> Studying **Information Systems** at CESMAC. I build web applications **end to end**, from data modeling to the interface, and study architecture, design patterns and system design to understand the why behind each decision.
 
-## Sobre mim
+## O que eu faço?
 
-- **Do banco à interface:** backend em Python/Flask, banco em PostgreSQL e frontend em HTML, CSS e JavaScript
-- **Foco de estudo:** design de software, com design patterns, arquitetura em camadas, separação de responsabilidades e system design
-- **Automação no dia a dia:** scripts em Python e PowerShell para resolver problemas reais
+- **Back-end:** rotas e regras de negócio em Python/Flask, com PostgreSQL
+- **Banco de dados:** modelagem, SQL puro e transações
+- **Front-end:** HTML, CSS e JavaScript, sem framework
+- **Acessibilidade:** WCAG 2.1 AA e HTML semântico
+- **Automação:** scripts em Python e PowerShell para tarefas do dia a dia
 
 ## About me
 
-- **From database to interface:** Python/Flask backends, PostgreSQL databases and HTML, CSS & JavaScript frontends
-- **Study focus:** software design, including design patterns, layered architecture, separation of concerns and system design
-- **Accessibility as a requirement:** WCAG 2.1 AA and semantic HTML in a project that is live
-- **Everyday automation:** Python and PowerShell tooling to solve real problems
+- **Backend:** routes and business rules in Python/Flask, with PostgreSQL
+- **Database:** modeling, plain SQL and transactions
+- **Frontend:** HTML, CSS and JavaScript, no framework
+- **Accessibility:** WCAG 2.1 AA and semantic HTML
+- **Automation:** Python and PowerShell scripts for everyday tasks
 
----
+## Tech Stack
 
-## Projeto em destaque · Featured project
+**Back-end**
 
-### Bloome — loja de acessórios artesanais
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white)
 
-Loja de acessórios artesanais em Flask + PostgreSQL, no ar: catálogo, carrinho e pedidos, com acessibilidade WCAG 2.1 AA.
+**Front-end**
 
-<div align="center">
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-[![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white)](https://jinja.palletsprojects.com/)
-[![WCAG 2.1 AA](https://img.shields.io/badge/WCAG-2.1%20AA-2E7D32?style=flat-square)](https://www.w3.org/WAI/WCAG21/quickref/)
+**Dados**
 
-[![Ver site](https://img.shields.io/badge/Ver%20site-2E7D32?style=for-the-badge&logo=render&logoColor=white)](https://bloome-ztzp.onrender.com/)
-[![Código](https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-</div>
+**Ferramentas**
 
----
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+
+## Projetos
+
+- **[bloome-catalogo](https://github.com/martin-alexandre-707/bloome-catalogo)** — e-commerce em Flask + PostgreSQL, no ar, com acessibilidade WCAG 2.1 AA · [site](https://bloome-ztzp.onrender.com/) · [decisões](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
+- **[Bloome](https://github.com/martin-alexandre-707/Bloome)** — sistema de vendas com arquitetura em camadas (services, repositories)
+- **[bloome-ux](https://github.com/martin-alexandre-707/bloome-ux)** — documentação de UX/UI: pesquisa, fluxos e protótipos
+- **[Rh-C](https://github.com/martin-alexandre-707/Rh-C)** — exercícios de lógica e estruturas de dados em C
 
 ## GitHub
 
@@ -68,3 +71,9 @@ Loja de acessórios artesanais em Flask + PostgreSQL, no ar: catálogo, carrinho
 
 </div>
 
+---
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/martin-alexandre-724451409/)
+- [martinalexandre@outlook.com](mailto:martinalexandre@outlook.com)
