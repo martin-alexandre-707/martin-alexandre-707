@@ -34,6 +34,24 @@ Arquitetura e back-end são o meu foco: onde a regra de negócio mora, como as r
 - **Acessibilidade como requisito,** não como acabamento
 - **IA como crítica:** eu escrevo o raciocínio primeiro, ela aponta o que ficou de fora
 
+## Projeto em destaque: Bloome
+
+Loja de acessórios artesanais no ar, feita em **Flask + PostgreSQL** com frontend em HTML, CSS e JavaScript. É onde pratiquei boa parte do que sei hoje.
+
+- **SQL puro com `psycopg`, sem ORM**, para enxergar o custo de cada consulta
+- **Carrinho sem o preço na sessão**, com o total vindo do banco
+- **Pedido criado em transação**, com baixa de estoque no banco
+- **Acessibilidade WCAG 2.1 AA** tratada como requisito
+- **Decisões registradas** em `docs/DECISOES.md`, no formato de ADR
+
+<div align="center">
+
+[![Ver site](https://img.shields.io/badge/Ver%20site-2E7D32?style=for-the-badge&logo=render&logoColor=white)](https://bloome-ztzp.onrender.com/)
+[![Código](https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo/)
+[![Decisões](https://img.shields.io/badge/Decis%C3%B5es-ADRs-4B5563?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
+
+</div>
+
 ## O que estou estudando
 
 Um tema por vez, na ordem de um plano, terminando em uma entrega pequena:
@@ -53,6 +71,8 @@ Um tema por vez, na ordem de um plano, terminando em uma entrega pequena:
 ## In English
 
 Junior software engineer, studying Information Systems. I focus on **architecture and backend**: where business rules live, how responsibilities are split and what deserves documentation. I write the reasoning first and use AI to critique it, not to replace it.
+
+My main project is **Bloome**, a live Flask + PostgreSQL store where most of my practical decisions came from: plain SQL instead of an ORM, a cart that never trusts the client for prices, orders created inside a transaction, and accessibility as a requirement.
 
 Currently studying: data structures and OOP, HTTP/SQL/transactions, design patterns and layered architecture, documentation and ADRs, C4 system design, applied AI (RAG, agents, evaluation) and agent-based workflows such as BMAD.
 
