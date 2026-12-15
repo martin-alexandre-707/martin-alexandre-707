@@ -20,7 +20,6 @@ Cursando **Sistemas de Informação** no CESMAC. Construo aplicações web **de 
 - **Front-end:** HTML e CSS
 - **Acessibilidade:** WCAG 2.1 AA e HTML semântico
 - **Automação:** scripts em Python e PowerShell para tarefas do dia a dia
-- **Versionamento:** Git e GitHub no fluxo de trabalho, com histórico de commits e deploy a partir do repositório
 
 ## About me
 
@@ -29,7 +28,6 @@ Cursando **Sistemas de Informação** no CESMAC. Construo aplicações web **de 
 - **Frontend:** HTML and CSS
 - **Accessibility:** WCAG 2.1 AA and semantic HTML
 - **Automation:** Python and PowerShell scripts for everyday tasks
-- **Versioning:** Git and GitHub in the workflow, with commit history and deploys from the repository
 
 ## Tech Stack
 
@@ -68,5 +66,9 @@ Cursando **Sistemas de Informação** no CESMAC. Construo aplicações web **de 
 
 ## Contato
 
-- [LinkedIn](https://www.linkedin.com/in/martin-alexandre-724451409/)
-- [martinalexandre@outlook.com](mailto:martinalexandre@outlook.com)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Martin%20Alexandre-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martin-alexandre-724451409/)
+[![Email](https://img.shields.io/badge/Email-martinalexandre%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:martinalexandre@outlook.com)
+
+</div>
