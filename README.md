@@ -2,9 +2,9 @@
 
 **Engenheiro de Software Júnior** · arquitetura e back-end · Python, Flask e PostgreSQL
 
-[![Demo da loja Bloome: catálogo, página do produto e três decisões registradas em ADRs](assets/bloome-demo.gif)](https://bloome-ztzp.onrender.com/)
+[![Demo da loja Bloome: catálogo, página do produto e três decisões registradas em ADRs](assets/bloome-demo.gif)](https://bloome-catalogo.onrender.com/)
 
-Loja no ar: [bloome-ztzp.onrender.com](https://bloome-ztzp.onrender.com/) · Código: [bloome-catalogo](https://github.com/martin-alexandre-707/bloome-catalogo) · [Decisões de arquitetura](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
+Loja no ar: [bloome-catalogo.onrender.com](https://bloome-catalogo.onrender.com/) · Código: [bloome-catalogo](https://github.com/martin-alexandre-707/bloome-catalogo) · [Decisões de arquitetura](https://github.com/martin-alexandre-707/bloome-catalogo/blob/main/docs/DECISOES.md)
 
 Sistemas de Informação no CESMAC · atualmente no departamento de TI da SEMGE, em Maceió.
 
